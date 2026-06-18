@@ -1,0 +1,21 @@
+{
+  "default_directory": "C:\\Users\\User\\Downloads",
+  "email_settings": {
+    "sender_email": "88888@gmail.com",
+    "receiver_email": "88888@gmail.com",
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587
+  },
+  "file_mappings": {
+    ".pdf": "Documents",
+    ".docx": "Documents",
+    ".txt": "Documents",
+    ".jpg": "Images",
+    ".png": "Images",
+    ".jpeg": "Images",
+    ".mp4": "Videos",
+    ".mp3": "Music",
+    ".zip": "Archives",
+    ".rar": "Archives"
+  }
+}

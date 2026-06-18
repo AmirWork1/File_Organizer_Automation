@@ -1,0 +1,39 @@
+2026-06-18 12:13:03,775 [INFO] === [START] מערכת ארגון קבצים מתחילה ===
+2026-06-18 12:13:03,793 [INFO] משתמש בנתיב ברירת המחדל מההגדרות: C:\Users\Amir\Desktop\TestDownloads
+2026-06-18 12:13:03,794 [ERROR] הנתיב המבוקש לא קיים במחשב: C:\Users\Amir\Desktop\TestDownloads
+2026-06-18 12:13:09,289 [INFO] === [START] מערכת ארגון קבצים מתחילה ===
+2026-06-18 12:13:09,289 [INFO] משתמש בנתיב ברירת המחדל מההגדרות: C:\Users\Amir\Desktop\TestDownloads
+2026-06-18 12:13:09,290 [ERROR] הנתיב המבוקש לא קיים במחשב: C:\Users\Amir\Desktop\TestDownloads
+2026-06-18 12:16:09,972 [INFO] === [START] ===
+2026-06-18 12:16:09,973 [INFO] using the default directory: C:\Users\Amir\Desktop\TestDownloads
+2026-06-18 12:16:09,973 [ERROR] הנתיב המבוקש לא קיים במחשב: C:\Users\Amir\Desktop\TestDownloads
+2026-06-18 12:16:55,825 [INFO] === [START] ===
+2026-06-18 12:16:55,840 [INFO] using the default directory: C:\Users\Amir\Desktop\TestDownloads
+2026-06-18 12:16:55,841 [ERROR] הנתיב המבוקש לא קיים במחשב: C:\Users\Amir\Desktop\TestDownloads
+2026-06-18 12:17:49,788 [INFO] === [START] ===
+2026-06-18 12:17:49,788 [INFO] using the default directory: C:\Users\Amir\Desktop\TestDownloads
+2026-06-18 12:17:49,789 [ERROR] הנתיב המבוקש לא קיים במחשב: C:\Users\Amir\Desktop\TestDownloads
+2026-06-18 12:20:36,011 [INFO] === [START] ===
+2026-06-18 12:20:36,012 [INFO] using the default directory: C:\Users\Amir\Desktop\TestDownloads
+2026-06-18 12:20:36,012 [ERROR] הנתיב המבוקש לא קיים במחשב: C:\Users\Amir\Desktop\TestDownloads
+2026-06-18 12:23:33,539 [INFO] === [START] ===
+2026-06-18 12:23:33,551 [INFO] using the default directory: C:\Users\User\Downloads
+2026-06-18 12:23:33,602 [INFO]  1  files found for organization.
+2026-06-18 12:23:33,603 [ERROR] שגיאה בטיפול בקובץ 'TASM.rar': name 'get_unique_destination_path' is not defined
+2026-06-18 12:23:34,686 [ERROR] נכשלה שליחת המייל: name 'os' is not defined
+2026-06-18 12:23:34,687 [INFO] === [END]  ===
+2026-06-18 12:25:17,220 [INFO] === [START] ===
+2026-06-18 12:25:17,221 [INFO] using the default directory: C:\Users\User\Downloads
+2026-06-18 12:25:17,229 [INFO]  1  files found for organization.
+2026-06-18 12:25:17,234 [INFO] הועבר בהצלחה: TASM.rar -> Archives/
+2026-06-18 12:25:18,104 [ERROR] נכשלה שליחת המייל: name 'os' is not defined
+2026-06-18 12:25:18,104 [INFO] === [END]  ===
+2026-06-18 12:26:13,587 [INFO] === [START] ===
+2026-06-18 12:26:13,588 [INFO] using the default directory: C:\Users\User\Downloads
+2026-06-18 12:26:13,590 [INFO] no files to organize. Exiting.
+2026-06-18 12:27:29,736 [INFO] === [START] ===
+2026-06-18 12:27:29,737 [INFO] using the default directory: C:\Users\User\Downloads
+2026-06-18 12:27:29,744 [INFO]  1  files found for organization.
+2026-06-18 12:27:29,747 [INFO] הועבר בהצלחה: TASM.rar -> Archives/
+2026-06-18 12:27:30,346 [WARNING] המייל לא נשלח - לא הוגדרה סיסמת App Password תקנית.
+2026-06-18 12:27:30,542 [INFO] === [END]  ===
